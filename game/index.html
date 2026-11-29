@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EMBERFIST — a two-player fighting game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #140a1e; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; font-family: Georgia, serif; }
+  #wrap { width: min(1280px, 100vw, calc((100vh - var(--hint-h, 60px)) * 16 / 9)); }
+  canvas { display: block; width: 100%; height: auto; background: #2b1a4d; cursor: pointer; }
+  #hint { color: #cbb8e8; text-align: center; font-size: 14px; padding: 10px 16px; line-height: 1.5; }
+  #hint b { color: #ffd23e; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game"></canvas>
+  <div id="hint"><b>EMBERFIST</b> — P1: A/D move · W jump · S block · F jab · G kick · H fireball · J super &nbsp;|&nbsp; P2: arrows · K jab · L kick · I fireball · O super &nbsp;|&nbsp; double-tap a direction to dash. Click the menu to play. Sound: synthesized, no files.</div>
+</div>
+<script src="src/config.js"></script>
+<script src="src/input.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/fighter.js"></script>
+<script src="src/ai.js"></script>
+<script src="src/render.js"></script>
+<script src="src/hud.js"></script>
+<script src="src/game.js"></script>
+</body>
+</html>
